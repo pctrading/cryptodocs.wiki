@@ -21,3 +21,4 @@ You never know, luck is what it mainly takes. Based on input from fellow miners,
 
 ## Extra notes
 Current block height / 10, rounded up = number of coins for 1 entry. Is this for PoS reward???
+Feb 21
