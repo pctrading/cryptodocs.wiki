@@ -1,2 +1,0 @@
-# Coins
-* Pulsar Coin (PLSR)
