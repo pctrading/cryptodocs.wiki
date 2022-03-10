@@ -2,12 +2,13 @@
 ### Wallet and node
 The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
 ### PoS and PoW
-PoS is one and PoW is the other <to be completed>
+</to be completed>PoS is one and PoW is the other </to be completed>
 
 ## Wallet
 * Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
 * Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
-* When upgrading **always perform a backup** before starting
+* When upgrading **always perform a backup** before starting the upgrade
+
 ## Staking
 ### What is the minimum amount needed for staking?
 The minimum is 1 PLSR
@@ -27,6 +28,9 @@ Based on input from fellow miners, consider this:
 * You never know, luck is what it mainly takes. A PoS reward is a probability.
 * More money in your wallet can lead to faster rewards
 
+## Debug
+### Where can I find the log files?
+On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
 ## Extra notes, to be checked
 * Current block height / 10, rounded up = number of coins for 1 entry. Is this for PoS reward???
 * Think about the likelihood you win a block as a 720 blocks per day * <Your Balance>/<Total Staked Coin> = Estimated Amount of PoS blocks won per day
