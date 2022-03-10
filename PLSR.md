@@ -7,8 +7,14 @@ The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
 ## Wallet
 ### Wallet installation
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
-
+### Windows
 Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
+### Linux
+* Download: `wget https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases/download/v1.1.1/pulsar-1.1.1-linux_gnu64.tar.gz`
+* Extract: `tar xvf pulsar-1.1.1-linux_gnu64.tar.gz`
+* Run in background: `./pulsard --server --daemon --banscore=10000`
+* (Recommended) Encrypt your wallet with passphrase: `./pulsar-cli encryptwallet "YOUR PASSPHRASE HERE"` (run previous command again as daemon is stopped)
+* Unlock your wallet: `./pulsar-cli walletpassphrase "YOUR PASSPHRASE HERE" 960000 true`
 ### Upgrade
 When upgrading **always perform a backup** before starting the upgrade
 
@@ -31,7 +37,7 @@ Based on input from fellow miners, consider this:
 * You never know, luck is what it mainly takes. A PoS reward is a probability.
 * More money in your wallet can lead to faster rewards
 ### How many peer connections do I need to get a stake reward?
-1 is enough! Numbers of connections is not important, however latency is (you might get an orphan block with bad latency as someone else would submit faster)
+1 is enough! Some people have a theory that the number of connections might slightly improve your chances, however latency is more important to check (you might get an orphan block with bad latency as someone else would submit faster)
 ### Who gets the stake reward?
 There is a kind of random selection of a wallet to validate the next block and that address will get the reward
 
@@ -42,9 +48,12 @@ On windows you can find the debug.log file in the folder where you saved your wa
 ## CLI
 ### Help
 * run `./pulsar-cli -h` for basic commands help and `./pulsar-cli help` for Pulsar specific commands (same for the daemon ./pulsard)
-
+### Commands
+* View default wallet address: `./pulsar-cli getaccountaddress ""`
+* Create new receiving address: `./pulsar-cli getnewaddress "LABEL"`
+* View wallet status: `./pulsar-cli getwalletinfo`
 ## Extra notes, to be checked
 * Current block height / 10, rounded up = number of coins for 1 entry. Is this for PoS reward???
 * Think about the likelihood you win a block as a 720 blocks per day * <Your Balance>/<Total Staked Coin> = Estimated Amount of PoS blocks won per day
-* With about 4500 PLSR in your wallet, you could expect 1 pos award (90 PLSR) per day
+* With about 4500 PLSR in your wallet, you have a good chance of expecting 1 PoS award (90 PLSR) per day, with 9k you could expect 2 per day
 * Wallet/daemon should be run with -banscore=10000, also repeatedly unban nodes.
