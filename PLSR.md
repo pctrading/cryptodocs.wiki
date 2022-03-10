@@ -32,6 +32,8 @@ Based on input from fellow miners, consider this:
 * More money in your wallet can lead to faster rewards
 ### How many peer connections do I need to get a stake reward?
 1 is enough! Numbers of connections is not important, however latency is (you might get an orphan block with bad latency as someone else would submit faster)
+### Who gets the stake reward?
+There is a kind of random selection of a wallet to validate the next block and that address will get the reward
 
 ## Debug
 ### Where can I find the log files?
