@@ -5,9 +5,12 @@ The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
 </to be completed>PoS is one and PoW is the other </to be completed>
 
 ## Wallet
-* Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
-* Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
-* When upgrading **always perform a backup** before starting the upgrade
+### Wallet installation
+Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
+
+Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
+### Upgrade
+When upgrading **always perform a backup** before starting the upgrade
 
 ## Staking
 ### What is the minimum amount needed for staking?
