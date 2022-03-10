@@ -6,8 +6,7 @@ The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
 ### PoS and PoW
 </to be completed> PoS is staking rewards and PoW is mining rewards </to be completed>
 
-## Wallet
-### Wallet installation
+## Wallet installation and upgrade
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
 ### Windows
 Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
@@ -17,6 +16,9 @@ Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
 * Run in background: `./pulsard --server --daemon --banscore=10000`
 * (Recommended) Encrypt your wallet with passphrase: `./pulsar-cli encryptwallet "YOUR PASSPHRASE HERE"` (run previous command again as daemon is stopped)
 * Unlock your wallet: `./pulsar-cli walletpassphrase "YOUR PASSPHRASE HERE" 960000 true`
+### Notes
+* Run `"c:\program files\pulsar\pulsar-qt.exe" -banscore=10000` to prevent your wallet being out of stake by loosing active connections or add `banscore=10000` in your pulsar config file
+
 ### Upgrade
 When upgrading **always perform a backup** before starting the upgrade
 
