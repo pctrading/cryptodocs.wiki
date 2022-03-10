@@ -1,10 +1,11 @@
 ## DISCLAIMER
 This information is taken from various sources but is **not** the official source for all info. Any additions are very very welcome and will be evaluated!
 ## Dictionary
-### Wallet and node
-The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
-### PoS and PoW
-</to be completed> PoS is staking rewards and PoW is mining rewards </to be completed>
+Wallet and node
+> The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
+
+PoS and PoW
+> </to be completed> PoS is staking rewards and PoW is mining rewards </to be completed>
 
 ## Wallet installation and upgrade
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
