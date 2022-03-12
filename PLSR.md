@@ -46,6 +46,20 @@ Based on input from fellow miners, consider this:
 ### Who gets the stake reward?
 There is a kind of random selection of a wallet to validate the next block and that address will get the reward
 
+## Hashrates
+| Processor | Type  | Cores | Threads | Clock   | Voltage | Hashrate   | Miner    |
+|-----------|-------|-------|---------|---------|---------|------------|----------|
+| Ryzen     | 3950x | 16    | 32      | 4.1 Ghz | 1.15v   | 99.44 kh/s |          |
+| Ryzen     | 3900x | 12    | 24      | 3.9 Ghz | 1.05v   | 69.80 kh/s |          |
+| Ryzen     |       |       |         |         |         |            |          |
+| Ryzen     |       |       |         |         |         |            |          |
+| Ryzen     |       |       |         |         |         |            |          |
+| Ryzen     |       |       |         |         |         |            |          |
+|           |       |       |         |         |         |            |          |
+|           |       |       |         |         |         |            |          |
+|           |       |       |         |         |         |            |          |
+|           |       |       |         |         |         |            |          |
+
 ## Debug
 ### Where can I find the log files?
 On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
@@ -57,6 +71,7 @@ On windows you can find the debug.log file in the folder where you saved your wa
 * View default wallet address: `./pulsar-cli getaccountaddress ""`
 * Create new receiving address: `./pulsar-cli getnewaddress "LABEL"`
 * View wallet status: `./pulsar-cli getwalletinfo`
+
 ## Extra notes, to be checked
 * Current block height / 10, rounded up = number of coins for 1 entry. Is this for PoS reward???
 * Think about the likelihood you win a block as a 720 blocks per day * <Your Balance>/<Total Staked Coin> = Estimated Amount of PoS blocks won per day
