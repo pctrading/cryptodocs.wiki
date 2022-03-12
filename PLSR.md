@@ -47,18 +47,17 @@ Based on input from fellow miners, consider this:
 There is a kind of random selection of a wallet to validate the next block and that address will get the reward
 
 ## Hashrates
-| Processor | Type  | Cores | Threads | Clock   | Voltage | Hashrate   | Miner    |
-|-----------|-------|-------|---------|---------|---------|------------|----------|
-| Ryzen     | 3950x | 16    | 32      | 4.1 Ghz | 1.15v   | 99.44 kh/s |          |
-| Ryzen     | 3900x | 12    | 24      | 3.9 Ghz | 1.05v   | 69.80 kh/s |          |
-| Ryzen     |       |       |         |         |         |            |          |
-| Ryzen     |       |       |         |         |         |            |          |
-| Ryzen     |       |       |         |         |         |            |          |
-| Ryzen     |       |       |         |         |         |            |          |
-|           |       |       |         |         |         |            |          |
-|           |       |       |         |         |         |            |          |
-|           |       |       |         |         |         |            |          |
-|           |       |       |         |         |         |            |          |
+| Processor | Type            | Cores | Threads |  clock  | Voltage | PLSR Hashrate | Miner          |
+|-----------|-----------------|:-----:|:-------:|:-------:|:-------:|:-------------:|----------------|
+| Ryzen     | 3950x           |   16  |    32   | 4.1 Ghz |  1.15v  |   99.44 kh/s  |                |
+| Ryzen     | 3900x           |   12  |    24   | 3.9 Ghz |  1.05v  |   69.80 kh/s  |                |
+| Ryzen     | 5900x           |   12  |    24   | 3.9 Ghz |  1.05v  |               |                |
+| Ryzen     | 5900x           |   12  |    24   | 4.1 Ghz |  1.05v  |   85.00 kh/s  |                |
+| Ryzen     | 5900x           |   12  |    24   | 4.2 Ghz |  1.1v   |   85.00 kh/s  |                |
+| Ryzen     | 5900x           |   12  |    22   | 3.9 Ghz |  1.2v   |   80.00 kh/s  |                |
+| Intel     | Xeon E5-2695 v2 |   12  |    24   | 2.4 Ghz |         |   39.72 kh/s  | SRBMiner-Multi |
+| Intel     | i5-4570T        |   2   |    4    | 2.9 Ghz |         |   5.83 kh/s   | SRBMiner-Multi |
+| Intel     | Core2 Duo T7300 |   2   |    2    | 2.0 Ghz |         |   2.72 kh/s   | SRBMiner-Multi |
 
 ## Debug
 ### Where can I find the log files?
