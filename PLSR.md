@@ -5,7 +5,7 @@ Wallet and node
 > The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
 
 PoS and PoW
-> </to be completed> PoS is staking rewards and PoW is mining rewards </to be completed>
+> PoS is staking rewards and PoW is mining rewards
 
 ## Wallet installation and upgrade
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
@@ -47,6 +47,7 @@ Based on input from fellow miners, consider this:
 There is a kind of random selection of a wallet to validate the next block and that address will get the reward
 
 ## Hashrates
+The results in this table is a mix of hashrates provided by real miners and from stock. Numbers may vary depending on operating system, RAM and overclock settings. These estimated hashrates are a snapshot taken at a moment in time. Numbers vary daily so use this table as a guide only.
 | Processor | Type               | Cores | Threads |  clock  | Voltage | Hashrate 0.9.2 |
 |-----------|--------------------|:-----:|:-------:|:-------:|---------|:--------------:|
 | Ryzen     | Threadripper 3960x |       |         |         |         |   146.50 kh/s  |
