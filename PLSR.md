@@ -86,7 +86,8 @@ On windows you can find the debug.log file in the folder where you saved your wa
 * Create new receiving address: `./pulsar-cli getnewaddress "LABEL"`
 * View wallet status: `./pulsar-cli getwalletinfo`
 
-## Extra notes, to be checked
+## Extra notes, to be checked/confirmed
+* When mining both GPU and CPU and you use SRBminer for CPU mining, always reduce 1 or 2 threads.
 * Current block height / 10, rounded up = number of coins for 1 entry. Is this for PoS reward???
 * Think about the likelihood you win a block as a 720 blocks per day * <Your Balance>/<Total Staked Coin> = Estimated Amount of PoS blocks won per day
 * With about 4500 PLSR in your wallet, you have a good chance of expecting 1 PoS award (90 PLSR) per day, with 9k you could expect 2 per day
