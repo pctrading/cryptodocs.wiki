@@ -51,7 +51,7 @@ The results in this table is a mix of hashrates provided by real miners and from
 | Processor | Type               | Cores | Threads |  clock  | Voltage | Hashrate 0.9.2 | Hashrate 0.9.3 |
 |-----------|--------------------|:-----:|:-------:|:-------:|---------|:--------------:|:--------------:|
 | Ryzen     | Threadripper 3960x |       |         |         |         |   146.50 kh/s  |   188.00 kh/s  |
-| Ryzen     | 5950x              |   16  |    32   | 4.0 Ghz |         |   137.00 kh/s  |                |
+| Ryzen     | 5950x              |   16  |    32   | 4.0 Ghz |         |                |   137.00 kh/s  |
 | Ryzen     | 5950x              |   16  |    30   |         |         |   107.00 kh/s  |                |
 | Ryzen     | 3950x              |   16  |    32   | 4.1 Ghz |  1.15v  |   99.44 kh/s   |                |
 | Ryzen     | 5900x              |   12  |    22   |         |         |   89.12 kh/s   |                |
@@ -64,7 +64,7 @@ The results in this table is a mix of hashrates provided by real miners and from
 | Intel     | Xeon E5-2695 v2    |   12  |    24   | 2.4 Ghz |         |   39.72 kh/s   |                |
 | Ryzen     | 2700x              |   8   |    16   |         |         |   39.72 kh/s   |   50.00 kh/s   |
 | Ryzen     | 3600               |   6   |    12   | 3.8 Ghz |  1.1v   |   35.00 kh/s   |   45.00 kh/s   |
-| Ryzen     | 4500U              |   6   |    6    |         |         |   32.00 kh/s   |                |
+| Ryzen     | 4500U              |   6   |    6    |         |         |                |   32.00 kh/s   |
 | Intel     | i5-8500T           |   6   |    6    |         |         |   24.00 kh/s   |   34.00 kh/s   |
 | Intel     | i5-4590S           |   4   |    4    |         |         |   21.00 kh/s   |                |
 | Intel     | i5-4590T           |   4   |    4    |         |         |   16.00 kh/s   |                |
