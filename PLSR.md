@@ -30,7 +30,7 @@ When upgrading **always perform a backup** before starting the upgrade
 ## Staking
 ### What is the minimum amount needed for staking?
 The minimum is 1 PLSR
-### How does stake rewarding work?
+### How much is the stake reward?
 The PoS reward is 90 PLSR
 ### Any 'pool' staking sites?
 * For the moment only Beehive wallet seems to offer staking rewards
@@ -90,7 +90,8 @@ The results in this table is a mix of hashrates provided by real miners and from
 
 ## Debug
 ### Where can I find the log files?
-On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
+* On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
+* On Linux the default is ~/.pulsar folder (so in your home folder)
 
 ## CLI
 ### Help
