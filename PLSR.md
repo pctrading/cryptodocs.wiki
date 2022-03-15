@@ -7,6 +7,10 @@ Wallet and node
 PoS and PoW
 > PoS is staking rewards and PoW is mining rewards
 
+## Pulsar coin (PLSR) general info
+* Check out the [pulsarcoin.org](https://pulsarcoin.org) website and the [Whitepaper](https://abaf230f-0ce3-472b-8c99-2ef0cf620d75.filesusr.com/ugd/9e9aa0_9dccab7361d14818a7858ab3fb0c6b90.pdf)
+* Use the [block explorer](https://explorer.pulsarcoin.org/) to see transactions
+
 ## Wallet installation and upgrade
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
 ### Windows
