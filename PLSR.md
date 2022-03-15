@@ -5,7 +5,7 @@ Wallet and node
 > The wallet is the node, there are no separate master/smart nodes in Pulsar Coin
 
 PoS and PoW
-> PoS is staking rewards and PoW is mining rewards
+> PoS (Proof-of-Stake) is staking reward and PoW (Proof-of-Work) is mining reward
 
 ## Pulsar coin (PLSR) general info
 * Check out the [pulsarcoin.org](https://pulsarcoin.org) website and the [Whitepaper](https://abaf230f-0ce3-472b-8c99-2ef0cf620d75.filesusr.com/ugd/9e9aa0_9dccab7361d14818a7858ab3fb0c6b90.pdf)
