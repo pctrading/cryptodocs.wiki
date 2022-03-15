@@ -28,8 +28,8 @@ When upgrading **always perform a backup** before starting the upgrade
 The minimum is 1 PLSR
 ### How does stake rewarding work?
 The PoS reward is 90 PLSR
-### I have an online Wallet, can I use it for staking?
-* Beehive wallet: You cannot (at the moment of writing) get staking rewards
+### Any 'pool' staking sites?
+* For the moment only Beehive wallet seems to offer staking rewards
 ### Is my wallet ready to get stake rewards?
 For qt-based wallets:
 * Make sure you have the **latest version** from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases)
