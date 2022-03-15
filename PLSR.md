@@ -88,6 +88,9 @@ The results in this table is a mix of hashrates provided by real miners and from
 | Intel     | i5-4570T           |   2   |    4    |  2.9 Ghz |         |           5.83 kh/s          |           7.19 kh/s          |
 | Intel     | Core2 Duo T7300    |   2   |    2    |  2.0 Ghz |         |           2.72 kh/s          |                              |
 
+## Orphan blocks
+An orphan block is a block that is not confirmed and so not added to the blockchain, usually because another valid block was found and added just slightly before it. There is no reward for orphan blocks.
+
 ## Debug
 ### Where can I find the log files?
 * On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
