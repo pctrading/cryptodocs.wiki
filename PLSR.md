@@ -74,9 +74,9 @@ banscore=10000
 peertimeout=10000
 
 # MAIN STATIC NODES https://explorer.pulsarcoin.org/network
-addnode=103.249.70.51:5995
+addnode=216.128.141.31:5995
 addnode=149.28.244.210:5995
-# addnode=216.128.141.31:5995 currently sending invalid headers!
+addnode=103.249.70.51:5995
 
 # OTHER NODES
 addnode=14.18.32.195:5995
