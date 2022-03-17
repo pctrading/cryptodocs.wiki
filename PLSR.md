@@ -10,6 +10,7 @@ PoS and PoW
 ## Pulsar coin (PLSR) general info
 * Check out the [pulsarcoin.org](https://pulsarcoin.org) website and the [Whitepaper](https://img1.wsimg.com/blobby/go/49c224f8-4f9d-46d5-8fa4-a4dbc9bc0731/Whitepaper%20(Rev.%203-15-22).pdf)
 * Use the [block explorer](https://explorer.pulsarcoin.org/) to see transactions
+* Current price can be found on e.g. [coinpaprika.com](https://coinpaprika.com/coin/plsr-pulsar-coin/)
 
 ## Wallet installation and upgrade
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
