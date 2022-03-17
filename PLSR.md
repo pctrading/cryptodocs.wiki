@@ -51,6 +51,53 @@ Based on input from fellow miners, consider this:
 ### Who gets the stake reward?
 There is a kind of random selection of a wallet to validate the next block and that address will get the reward
 
+## Orphan blocks
+An orphan block is a block that is not confirmed and so not added to the blockchain, usually because another valid block was found and added just slightly before it. There is no reward for orphan blocks.
+
+## Debug
+### Where can I find the log files?
+* On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
+* On Linux the default is ~/.pulsar folder (so in your home folder)
+
+## CLI
+### Help
+* run `./pulsar-cli -h` for basic commands help and `./pulsar-cli help` for Pulsar specific commands (same for the daemon ./pulsard)
+### Commands
+* View default wallet address: `./pulsar-cli getaccountaddress ""`
+* Create new receiving address: `./pulsar-cli getnewaddress "LABEL"`
+* View wallet status: `./pulsar-cli getwalletinfo`
+
+## pulsar.config
+Consider adding banscore, peertimeout and some nodes to your config file
+<pre>
+banscore=10000
+peertimeout=10000
+
+# MAIN STATIC NODES https://explorer.pulsarcoin.org/network
+addnode=103.249.70.51:5995
+addnode=149.28.244.210:5995
+# addnode=216.128.141.31:5995 currently sending invalid headers!
+
+# OTHER NODES
+addnode=14.18.32.195:5995
+addnode=39.164.244.3:5995
+addnode=49.232.212.225:5995
+addnode=62.122.201.178:5995
+addnode=71.86.208.108:5995
+addnode=72.206.127.43:5995
+addnode=82.156.69.199:5995
+addnode=95.129.58.28:5995
+addnode=109.167.134.30:5995
+addnode=120.88.87.45:5995
+addnode=122.148.134.55:5995
+addnode=152.136.184.128:5995
+addnode=162.239.111.198:5995
+addnode=176.215.69.198:5995 
+addnode=192.3.152.135:5995
+addnode=192.46.215.125:5995
+
+</pre>
+
 ## Hashrates
 The results in this table is a mix of hashrates provided by real miners and from stock. Numbers may vary depending on operating system, RAM and overclock settings. These estimated hashrates are a snapshot taken at a moment in time. Numbers vary daily so use this table as a guide only.
 | Processor | Type               | Cores | Threads |  clock  | Voltage | Hashrate<br />SRBMiner 0.9.2 | Hashrate<br />SRBMiner 0.9.3 |
@@ -83,6 +130,7 @@ The results in this table is a mix of hashrates provided by real miners and from
 | Intel     | i7-8700            |   6   |    12   |         |         |          37.00 kh/s          |          45.00 kh/s          |
 | Intel     | i5-11400           |   6   |    12   |         |         |          32.00 kh/s          |          43.00 kh/s          |
 | Intel     | i7-7700HQ          |   4   |    7    | 2.8 Ghz |         |                              |          25.05 kh/s          |
+| Intel     | i7-2600            |   4   |    8    | 3.8 Ghz |         |                              |          24.00 kh/s          |
 | Intel     | i7-3740QM          |   4   |    8    | 2.7 Ghz |         |                              |          18.00 kh/s          |
 | Intel     | i5-8500T           |   6   |    6    |         |         |          24.00 kh/s          |          34.00 kh/s          |
 | Intel     | i5-4590S           |   4   |    4    |         |         |          21.00 kh/s          |                              |
@@ -98,21 +146,6 @@ The results in this table is a mix of hashrates provided by real miners and from
 | Intel     | Core2 Duo T7300    |   2   |    2    | 2.0 Ghz |         |           2.72 kh/s          |                              |
 | Intel     | Celeron 3855U      |   2   |    2    | 1.6 Ghz |         |                              |           5.00 kh7s          |
 
-## Orphan blocks
-An orphan block is a block that is not confirmed and so not added to the blockchain, usually because another valid block was found and added just slightly before it. There is no reward for orphan blocks.
-
-## Debug
-### Where can I find the log files?
-* On windows you can find the debug.log file in the folder where you saved your wallet. Default is %APPDATA% , so \appdata\Roaming\Pulsar\debug.log
-* On Linux the default is ~/.pulsar folder (so in your home folder)
-
-## CLI
-### Help
-* run `./pulsar-cli -h` for basic commands help and `./pulsar-cli help` for Pulsar specific commands (same for the daemon ./pulsard)
-### Commands
-* View default wallet address: `./pulsar-cli getaccountaddress ""`
-* Create new receiving address: `./pulsar-cli getnewaddress "LABEL"`
-* View wallet status: `./pulsar-cli getwalletinfo`
 
 ## Extra notes, to be checked/confirmed
 * When mining both GPU and CPU and you use SRBminer for CPU mining, always reduce 1 or 2 threads.
