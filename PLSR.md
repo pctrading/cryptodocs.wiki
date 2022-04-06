@@ -16,6 +16,8 @@ PoS and PoW
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
 ### Windows
 Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
+### Mac
+Default path for the Pulsar folder is probably /users/macbook/Library/Application Support/Pulsar
 ### Linux
 * Download: `wget https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases/download/v1.1.1/pulsar-1.1.1-linux_gnu64.tar.gz`
 * Extract: `tar xvf pulsar-1.1.1-linux_gnu64.tar.gz`
