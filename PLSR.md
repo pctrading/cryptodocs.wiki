@@ -98,55 +98,76 @@ addnode=192.46.215.125:5995
 
 </pre>
 
+## Performance
+Tuning your miner is very important. E.g. Using all threads except one or two will let the Operating system perform it's tasks or leave room for your GPU mining software to do its job.
+In the following examples, we will leave 1 thread free, use rplant (SSL) as main and coolminerz (no-SSL) as backup server, but please choose your own favorite servers. Copy this to multiple rigs/machines and just change the WORKERNAME
+### Linux
+<pre>
+#!/bin/sh
+WORKERNAME=example
+THREADS=$(nproc --all)
+THREADS=$((THREADS-1))
+while [ 1 ]; do
+  sudo ./SRBMiner-MULTI --disable-gpu --algorithm curvehash --pool stratum+tcps://stratum-eu.rplant.xyz:17030!stratum+tcp://coolminerz.hopto.org:3650 --wallet PVVkqGsFTu4mNRYor4YMrTXTanuDicixMM."${WORKERNAME}" --password x!c=PLSR --cpu-threads "${THREADS}"
+done
+</pre>
+### Windows
+<pre>
+<i>Will be added in the next days</i>
+</pre>
+
 ## Hashrates
 The results in this table is a mix of hashrates provided by real miners and from stock. Numbers may vary depending on operating system, RAM and overclock settings. These estimated hashrates are a snapshot taken at a moment in time. Numbers vary daily so use this table as a guide only.
-| Processor | Type               | Cores | Threads |  clock  | Voltage | Hashrate<br />SRBMiner 0.9.2 | Hashrate<br />SRBMiner 0.9.3 |
-|-----------|--------------------|:-----:|:-------:|:-------:|---------|:----------------------------:|:----------------------------:|
-| Ryzen     | Threadripper 3990x |   64  |   128   |         |         |                              |          444.15 kh/s         |
-| Ryzen     | Threadripper 3970x |       |         |         |         |          170.00 kh/s         |          234.00 kh/s         |
-| Ryzen     | Threadripper 3960x |       |         |         |         |          146.50 kh/s         |          188.00 kh/s         |
-| Intel     | Dual Xeon 2697v3   |   28  |    56   | 3.3 Ghz |         |                              |          143.12 kh/s         |
-| Ryzen     | 5950x              |   16  |    30   | 4.0 Ghz |         |                              |          142.90 kh/s         |
-| Ryzen     | 5950x              |   16  |    32   | 4.0 Ghz |         |                              |          137.00 kh/s         |
-| Ryzen     | 5950x              |   16  |    30   |         |         |          107.00 kh/s         |                              |
-| Ryzen     | 3950x              |   16  |    32   | 4.1 Ghz | 1.15v   |          99.44 kh/s          |                              |
-| Ryzen     | 3950x              |   16  |    32   |         |         |                              |          115.00 kh/s         |
-| Ryzen     | 5900x              |   12  |    22   |         |         |          89.12 kh/s          |                              |
-| Ryzen     | 5900x              |   12  |    24   | 4.1 Ghz | 1.05v   |          85.00 kh/s          |                              |
-| Ryzen     | 5900x              |   12  |    24   | 4.2 Ghz | 1.1v    |          85.00 kh/s          |          108.00 kh/s         |
-| Ryzen     | 5900x              |   12  |    22   | 3.9 Ghz | 1.2v    |          80.00 kh/s          |                              |
-| Ryzen     | 5900x              |   12  |    24   | 3.9 Ghz | 1.05v   |          79.00 kh/s          |                              |
-| Ryzen     | 3900x              |   12  |    24   | 3.9 Ghz | 1.05v   |          69.80 kh/s          |          85.00 kh/s          |
-| Ryzen     | 5800x              |   8   |    16   | 4.6 Ghz | 1.25v   |                              |          75.33 kh/s          |
-| Ryzen     | 3700x              |   8   |    15   | 4.0 Ghz |         |          46.00 kh/s          |          64.00 kh/s          |
-| Ryzen     | 5600x              |   6   |    12   | 3.7 Ghz |         |          43.30 kh/s          |          56.63 kh/s          |
-| Intel     | Xeon E5-2695 v2    |   12  |    24   | 2.4 Ghz |         |          39.72 kh/s          |          49.57 kh/s          |
-| Ryzen     | 2700x              |   8   |    16   |         |         |          39.72 kh/s          |          50.00 kh/s          |
-| Ryzen     | 3600               |   6   |    12   | 3.8 Ghz | 1.1v    |          35.00 kh/s          |          45.00 kh/s          |
-| Intel     | Xeon 2560 duo      |   12  |    24   |         |         |                              |          39.60 kh/s          |
-| Ryzen     | 4500U              |   6   |    6    |         |         |                              |          32.00 kh/s          |
-| Intel     | i7-10700           |   8   |    16   |         |         |          65.00 kh/s          |          75.00 kh/s          |
-| Intel     | i7-8700k           |   6   |    12   |         |         |          37.00 kh/s          |          52.00 kh/s          |
-| Intel     | i7-8700            |   6   |    12   |         |         |          37.00 kh/s          |          45.00 kh/s          |
-| Intel     | i5-11400           |   6   |    12   |         |         |          32.00 kh/s          |          43.00 kh/s          |
-| Intel     | i7-7700HQ          |   4   |    7    | 2.8 Ghz |         |                              |          25.05 kh/s          |
-| Intel     | i7-2600            |   4   |    8    | 3.8 Ghz |         |                              |          24.00 kh/s          |
-| Intel     | i7-3740QM          |   4   |    8    | 2.7 Ghz |         |                              |          18.00 kh/s          |
-| Intel     | i5-8500T           |   6   |    6    |         |         |          24.00 kh/s          |          34.00 kh/s          |
-| Intel     | i5-4590S           |   4   |    4    |         |         |          21.00 kh/s          |                              |
-| Intel     | i5-4590T           |   4   |    4    |         |         |          16.00 kh/s          |                              |
-| Intel     | i5-3570k           |   4   |    4    | 3.5 Ghz | 1.15v   |                              |           21.4 kh/s          |
-| Intel     | i5-6500T           |   4   |    4    |         |         |          20.00 kh/s          |                              |
-| Intel     | i5-2500k           |   4   |    4    | 3.7 Ghz |         |                              |          16.90 kh/s          |
-| Intel     | Pentium G4560      |   2   |    4    | 3.5 Ghz |         |                              |          12.50 kh/s          |
-| Intel     | i3-3220            |   2   |    4    | 3.3 Ghz |         |                              |           9.50 kh/s          |
-| Intel     | i5-3230M           |   2   |    4    |         |         |           9.00 kh/s          |                              |
-| Intel     | i5-4200M           |   2   |    4    |         |         |           7.70 kh/s          |                              |
-| Intel     | i5-4570T           |   2   |    4    | 2.9 Ghz |         |           5.83 kh/s          |           7.19 kh/s          |
-| Intel     | Core2 Duo T7300    |   2   |    2    | 2.0 Ghz |         |           2.72 kh/s          |                              |
-| Intel     | Celeron 3855U      |   2   |    2    | 1.6 Ghz |         |                              |           5.00 kh7s          |
 
-
+_Note: If you think of tuning your processor, there is no good over or under clocking or volting settings in the long run, temp 70-72c is pretty good and always check power efficiency as overclocking or increase voltage will consume more._
+|   | Processor | Type               | Cores | Threads |   clock  | Voltage | Hashrate<br>SRBMiner<br>0.9.2 | Hashrate<br>SRBMiner<br>0.9.3 | Hashrate<br>SRBMiner<br>0.9.4 |
+|---|-----------|--------------------|:-----:|:-------:|:--------:|---------|:-----------------------------:|:-----------------------------:|:-----------------------------:|
+|   | Ryzen     | Threadripper 3990x |   64  |   128   |          |         |                               |          444.15 kh/s          |                               |
+|   | Ryzen     | Threadripper 3970x |       |         |          |         |          170.00 kh/s          |          234.00 kh/s          |                               |
+|   | Ryzen     | Threadripper 3960x |       |         |          |         |          146.50 kh/s          |          188.00 kh/s          |                               |
+|   | Intel     | Dual Xeon 2699v3   |   17  |    17   |  2.7 Ghz |         |                               |                               |          178.67 kH/s          |
+|   | Intel     | Dual Xeon 2697v3   |   28  |    56   |  3.3 Ghz |         |                               |          143.12 kh/s          |                               |
+|   | Ryzen     | 5950x              |   16  |    31   |  4.0 Ghz |         |                               |          146.00 kh/s          |          155.00 kh/s          |
+|   | Ryzen     | 5950x              |   16  |    30   |  4.0 Ghz |         |                               |          142.90 kh/s          |                               |
+|   | Ryzen     | 5950x              |   16  |    32   |  4.0 Ghz |         |                               |          137.00 kh/s          |                               |
+|   | Ryzen     | 5950x              |   16  |    30   |          |         |          107.00 kh/s          |                               |                               |
+|   | Ryzen     | 5950x              |   15  |    30   | 4.45 Ghz |         |                               |                               |          131.89 kH/s          |
+|   | Ryzen     | 3950x              |   16  |    32   |  4.1 Ghz | 1.15v   |           99.44 kh/s          |                               |                               |
+|   | Ryzen     | 3950x              |   16  |    32   |          |         |                               |          115.00 kh/s          |                               |
+|   | Ryzen     | 5900x              |   12  |    22   |          |         |           89.12 kh/s          |                               |                               |
+|   | Ryzen     | 5900x              |   12  |    24   |  4.1 Ghz | 1.05v   |           85.00 kh/s          |                               |                               |
+|   | Ryzen     | 5900x              |   12  |    24   |  4.2 Ghz | 1.1v    |           85.00 kh/s          |          108.00 kh/s          |                               |
+|   | Ryzen     | 5900x              |   12  |    22   |  3.9 Ghz | 1.2v    |           80.00 kh/s          |                               |                               |
+|   | Ryzen     | 5900x              |   12  |    24   |  3.9 Ghz | 1.05v   |           79.00 kh/s          |                               |                               |
+|   | Ryzen     | 3900x              |   12  |    24   |  3.9 Ghz | 1.05v   |           69.80 kh/s          |           85.00 kh/s          |                               |
+|   | Ryzen     | 5800x              |   8   |    16   |  4.6 Ghz | 1.25v   |                               |           75.33 kh/s          |                               |
+|   | Ryzen     | 3700x              |   8   |    15   |  4.0 Ghz |         |           46.00 kh/s          |           64.00 kh/s          |                               |
+|   | Ryzen     | 5600x              |   6   |    12   |  3.7 Ghz |         |           43.30 kh/s          |           56.63 kh/s          |                               |
+|   | Intel     | Xeon E5-2695 v2    |   12  |    24   |  2.4 Ghz |         |           39.72 kh/s          |           49.57 kh/s          |                               |
+|   | Ryzen     | 2700x              |   8   |    16   |          |         |           39.72 kh/s          |           50.00 kh/s          |                               |
+|   | Ryzen     | 3600               |   6   |    12   |  3.8 Ghz | 1.1v    |           35.00 kh/s          |           45.00 kh/s          |           47.00 kh/s          |
+|   | Intel     | Xeon 2560 duo      |   12  |    24   |          |         |                               |           39.60 kh/s          |                               |
+|   | Ryzen     | 4500U              |   6   |    6    |          |         |                               |           32.00 kh/s          |                               |
+|   | Intel     | i7-10700           |   8   |    16   |          |         |           65.00 kh/s          |           75.00 kh/s          |                               |
+|   | Intel     | i7-8700k           |   6   |    12   |          |         |           37.00 kh/s          |           52.00 kh/s          |                               |
+|   | Intel     | i7-8700            |   6   |    12   |          |         |           37.00 kh/s          |           45.00 kh/s          |                               |
+|   | Intel     | i5-11400           |   6   |    12   |          |         |           32.00 kh/s          |           43.00 kh/s          |                               |
+|   | Intel     | i7-7700HQ          |   4   |    7    |  2.8 Ghz |         |                               |           25.05 kh/s          |                               |
+|   | Intel     | i7-2600            |   4   |    8    |  3.8 Ghz |         |                               |           24.00 kh/s          |                               |
+|   | Intel     | i7-3740QM          |   4   |    8    |  2.7 Ghz |         |                               |           18.00 kh/s          |                               |
+|   | Intel     | i5-8500T           |   6   |    6    |          |         |           24.00 kh/s          |           34.00 kh/s          |           40.00 kh/s          |
+|   | Intel     | i5-4590S           |   4   |    4    |          |         |           21.00 kh/s          |                               |                               |
+|   | Intel     | i5-4590T           |   4   |    4    |          |         |           16.00 kh/s          |                               |                               |
+|   | Intel     | i5-3570k           |   4   |    4    |  3.5 Ghz | 1.15v   |                               |           21.4 kh/s           |                               |
+|   | Intel     | i5-6500T           |   4   |    4    |          |         |           20.00 kh/s          |                               |                               |
+|   | Intel     | i5-2500k           |   4   |    4    |  3.7 Ghz |         |                               |           16.90 kh/s          |                               |
+|   | Intel     | Pentium G4560      |   2   |    4    |  3.5 Ghz |         |                               |           12.50 kh/s          |                               |
+|   | Intel     | i3-3220            |   2   |    4    |  3.3 Ghz |         |                               |           9.50 kh/s           |                               |
+|   | Intel     | i5-3230M           |   2   |    4    |          |         |           9.00 kh/s           |                               |                               |
+|   | Intel     | i5-4200M           |   2   |    4    |          |         |           7.70 kh/s           |                               |                               |
+|   | Intel     | i5-4570T           |   2   |    4    |  2.9 Ghz |         |           5.83 kh/s           |           7.19 kh/s           |                               |
+|   | Intel     | Core2 Duo T7300    |   2   |    2    |  2.0 Ghz |         |           2.72 kh/s           |                               |                               |
+|   | Intel     | Celeron 3855U      |   2   |    2    |  1.6 Ghz |         |                               |           5.00 kh7s           |                               |
 ## Extra notes, to be checked/confirmed
 * When mining both GPU and CPU and you use SRBminer for CPU mining, always reduce 1 or 2 threads.
 * Current block height / 10, rounded up = number of coins for 1 entry. Is this for PoS reward???
