@@ -16,15 +16,17 @@ PoS and PoW
 ## Wallet installation and upgrade
 Install the wallet from [GitHub](https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases). Define where your wallet will be stored and make regular backups!
 ### Windows
-Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
+* For security reasons, encrypt your wallet immediately (Settings > Encrypt) and backup your wallet.dat and your passphrase
+* Default path for windows is the Pulsar folder in %APPDATA% (\AppData\Roaming)
 ### Mac
-Default path for the Pulsar folder is probably /users/macbook/Library/Application Support/Pulsar
+* For security reasons, encrypt your wallet immediately and backup your wallet.dat and your passphrase
+* Default path for the Pulsar folder is probably /users/macbook/Library/Application Support/Pulsar
 ### Linux
 * Download: `wget https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases/download/v1.1.1/pulsar-1.1.1-linux_gnu64.tar.gz`
 * Extract: `tar xvf pulsar-1.1.1-linux_gnu64.tar.gz`
 * Run in background: `./pulsard --server --daemon --banscore=10000`
 * (Recommended) Encrypt your wallet with passphrase: `./pulsar-cli encryptwallet "YOUR PASSPHRASE HERE"` (run previous command again as daemon is stopped)
-* Unlock your wallet: `./pulsar-cli walletpassphrase "YOUR PASSPHRASE HERE" 960000 true`
+* Unlock your wallet: `./pulsar-cli walletpassphrase "YOUR PASSPHRASE HERE" 960000 true`(`true` unlocks for staking, `false` unlocks for transactions also)
 ### Notes
 * Run `"c:\program files\pulsar\pulsar-qt.exe" -banscore=10000` to prevent your wallet being out of stake by loosing active connections or add `banscore=10000` in your pulsar config file
 
